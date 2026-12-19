@@ -1,16 +1,16 @@
 # Smile Motion Tracker
 
-A browser app for experimenting with face and hand movement tracking. It uses MediaPipe Tasks Vision and needs camera access in the browser. The local dataset file is excluded from Git.
+Браузерное приложение для экспериментов с отслеживанием движений лица и рук. Принцип работы подойдет для обучения ИИ моделей и создания AR масок. Приложение использует MediaPipe Tasks Vision и требует доступа к камере в браузере.
 
-## Run locally
+## Запуск
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Open the local address printed by Vite and allow camera access. The app loads its vision models from the URLs configured in `index.html`.
+Откройте локальный адрес, указанный Vite, и разрешите доступ к камере. Приложение загружает свои модели компьютерного зрения с URL-адресов, указанных в `index.html`.
 
-## Screenshots
+## Screenshot
 
-<!-- Add screenshots to docs/screenshots/ and link them here. -->
+<img width="1710" height="987" alt="image" src="https://github.com/user-attachments/assets/9ce64f79-f18b-4bbf-8e83-056551903967" />
